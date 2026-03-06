@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 50px auto;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.title {
+  text-align: center;
+  color: white;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgb(131, 59, 161);
+  color: white;
+}
+
+button:hover{
+  padding: 15px 20px ;
+}
+
+.notes-list {
+  margin-top: 20px;
+}
+
+.note {
+  background: rgba(255,255,255,0.08);
+  color: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.edit {
+  
+  background-image: url('./assets/Edit\ note.svg');
+  background-repeat: no-repeat;
+  background-color: rgba(169, 169, 169, 0);
+  margin-left:25%;
+  padding: 15px;
+  width:60px;
+  height:50px;
+   
+  
+}
+
+.edit:hover{
+   background-color: rgba(169, 169, 169, 0.493);
+   margin: 3px;
+}
+
+.delete {
+  background: rgba(255, 0, 0, 0.712);
+  margin-left: 15%;
+  margin-top: 250%;
+  width: 60px;
+  padding: 10px;
+}
+
+.delete:hover{
+  padding: 12px 10px;
+}
+
+.para{
+  text-align: justify;
+  padding: 2px;
+  word-spacing:3px;
+  font-style:oblique;
+  line-height:170% ;
+}
+
+
+.note {
+  transition: 0.3s;
+}
+
+.note:hover {
+  transform: scale(1.02);
+  background: rgba(255,255,255,0.15);
+}
